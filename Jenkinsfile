@@ -1,6 +1,6 @@
 pipeline{
 	agent any
-}
+
 tools{
 	maven 'Maven'}
 	
@@ -22,4 +22,5 @@ stages{
 post{
 success{ echo 'Build Sucessful'}
 failure{ echo 'Build Failed'}
+}
 }
